@@ -50,6 +50,20 @@ export const projects = [
     action: 'View on Google Play',
   },
   {
+    slug: 'linkbank',
+    name: 'LinkBank',
+    category: 'Link management',
+    image: '/images/linkbank-store.webp',
+    alt: 'LinkBank saved websites app screenshot from Google Play',
+    storeImage: true,
+    screenshotCount: 6,
+    summary: 'An Android app that keeps your everyday websites in one place and opens them full screen, like apps.',
+    detail: 'LinkBank organises saved websites with folders, pinned links, and search. Each site has its own controls for cookies, ads and trackers, redirects, and permissions. Links can be typed in, shared from another app, or imported from browser bookmarks, with no account required. It also runs on Android TV, where a phone can send pages to the screen.',
+    stack: ['Android', 'Android TV'],
+    href: 'https://play.google.com/store/apps/details?id=com.link.bank',
+    action: 'View on Google Play',
+  },
+  {
     slug: 'regrip-facility',
     name: 'Tyre Management ERP',
     category: 'Tyre service operations',
@@ -204,4 +218,6 @@ export const skills = [
   ['Data and integration', 'Firestore, Firebase Authentication, REST APIs, Dio, SQLite'],
   ['IoT', 'ESP8266, ultrasonic sensing, haptic feedback'],
   ['Quality and release', 'Crashlytics, Firebase Analytics, unit testing, Git, Google Play Console'],
+  ['Marketing', 'WhatsApp broadcasts, social media campaigns, app launch promotion'],
+  ['Design', 'App interfaces, store screenshots, social media posts, promotional graphics'],
 ]

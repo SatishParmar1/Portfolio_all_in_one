@@ -11,12 +11,17 @@ const services = [
   ['IoT prototyping', 'Prototype connected devices and build companion mobile experiences for sensor data, controls, and alerts.'],
   ['Firebase and API integration', 'Add authentication, real-time data, REST integrations, and production monitoring.'],
   ['App maintenance and collaboration', 'Work alongside freelance developers, agencies, or product teams on features, performance, debugging, and release support.'],
+  ['WhatsApp broadcasting', 'Send offers, launches, and updates to customers who have opted in, with the message, graphics, and timing planned for each broadcast.'],
+  ['Digital marketing', 'Promote a business, product, or event with planned social media campaigns and regular content.'],
+  ['App launch and store listings', 'Prepare a Google Play page with clear copy and screenshots, then promote the app to its first users.'],
+  ['Graphic and UI design', 'Design app screens, social media posts, banners, and promotional graphics that fit your brand.'],
 ]
 
 const disciplines = [
   ['flutter', 'Flutter', 'I built TyreBook and TyreMitra for fleet and field operations, and publish reusable Flutter packages.', '/work/tyrebook/', 'See TyreBook'],
   ['react-native', 'React Native', 'I maintain Riims at Regrip India as part of a portfolio of live mobile apps.', '#career', 'See my experience'],
   ['iot', 'IoT', 'I prototype connected devices, including a wearable that alerts users to obstacles through vibration and audio.', '/work/assistive-knee-guard/', 'See the wearable'],
+  ['marketing', 'Marketing and design', 'I can run WhatsApp broadcasts and promotional campaigns, and design the graphics that go with them.', '#services', 'See my services'],
 ]
 
 const highlights = [
@@ -72,7 +77,7 @@ export default function Home() {
             <div className="hero-copy">
               <h1 id="intro-title"><span>Satish</span>{' '}<em>Parmar.</em></h1>
               <p className="lede">I build mobile apps and the devices they connect to.</p>
-              <ul className="hero-disciplines" aria-label="Development specialties">
+              <ul className="hero-disciplines" aria-label="Specialties">
                 {disciplines.map(([id, title]) => <li key={id}><a href={`#${id}`}>{title}</a></li>)}
               </ul>
               <div className="actions">
@@ -110,11 +115,11 @@ export default function Home() {
           <section className="contact" id="contact" aria-labelledby="contact-title">
             <div>
               <h3 id="contact-title">Let’s <em>talk.</em></h3>
-              <p>Hiring for a mobile or IoT role, planning an app, or looking for a development partner?</p>
+              <p>Hiring for a mobile or IoT role, planning an app, or looking for a development, marketing, or design partner?</p>
             </div>
             <div className="contact-details">
               <div className="actions">
-                <a className="button contact-primary" href={`mailto:${email}?subject=Mobile%20or%20IoT%20enquiry`}>Email me</a>
+                <a className="button contact-primary" href={`mailto:${email}?subject=Portfolio%20enquiry`}>Email me</a>
                 <a className="button contact-secondary" href={linkedin}>Connect on LinkedIn</a>
               </div>
               <a className="contact-address" href={`mailto:${email}`}>{email}</a>
